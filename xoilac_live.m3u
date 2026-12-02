@@ -1,3 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", [LIVE] Hiện không có trận đấu nào đang đá
-https://example.com/live.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 1' AFC Champions League Elite Jeonbuk 0 : 0 Gamba Osaka
+https://xoiche1.live/truc-tiep/jeonbuk-vs-gamba-osaka-02-12-2026-848590
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 1' AFC Champions League Two Seoul 0 : 0 Melbourne Victory
+https://xoiche1.live/truc-tiep/seoul-vs-melbourne-victory-02-12-2026-848905
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 1' AFC Champions League Two Viettel 0 : 0 Persib Bandung
+https://xoiche1.live/truc-tiep/viettel-vs-persib-bandung-02-12-2026-854467
