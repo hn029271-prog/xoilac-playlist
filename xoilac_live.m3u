@@ -1,3 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", [LIVE] Hiện không có trận đấu nào đang đá
-https://example.com/live.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 80' Saudi League Al Ahli SC 2 : 1 Al-Faisaly
+https://xoiche1.live/truc-tiep/al-ahli-sc-vs-al-faisaly-04-12-2026-825215
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 68' Stars League Al Sailiya 1 : 2 Al-Duhail
+https://xoiche1.live/truc-tiep/al-sailiya-vs-al-duhail-04-12-2026-867555
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", Nghỉ giữa hiệp FIFA U17 World Cup Japan U17 2 : 0 Colombia U17
+https://xoiche1.live/truc-tiep/japan-u17-vs-colombia-u17-04-12-2026-870950
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", Trực tiếp Süper Lig Galatasaray 0 : 0 Rizespor
+https://xoiche1.live/truc-tiep/galatasaray-vs-rizespor-04-12-2026-795753
