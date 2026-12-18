@@ -1,3 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", [LIVE] Hiện không có trận đấu nào đang đá
-https://example.com/live.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 85' Saudi League Al Khaleej 1 : 5 Al Diriyah
+https://xoiche1.live/truc-tiep/al-khaleej-vs-al-diriyah-18-12-2026-825238
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", 1' Saudi League Al Taawon 0 : 0 Al-Faisaly
+https://xoiche1.live/truc-tiep/al-taawon-vs-al-faisaly-18-12-2026-825241
