@@ -1,7 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", Nghỉ giữa hiệp V.League 1 Phu Dong Ninh Binh 0 : 0 Viettel
-https://xoiche1.live/truc-tiep/phu-dong-ninh-binh-vs-viettel-22-12-2026-851747
-#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", Trực tiếp Liga 1 Persebaya 0 : 0 Persik Kediri
-https://xoiche1.live/truc-tiep/persebaya-vs-persik-kediri-22-12-2026-841166
-#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", Trực tiếp Liga 1 Persijap Jepara 0 : 0 Persija Jakarta
-https://xoiche1.live/truc-tiep/persijap-jepara-vs-persija-jakarta-22-12-2026-841167
+#EXTINF:-1 tvg-logo="" group-title="Bóng Đá", [LIVE] Hiện không có trận đấu nào đang đá
+https://example.com/live.m3u8
